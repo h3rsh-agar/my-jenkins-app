@@ -1,13 +1,9 @@
 pipeline {
-    agent{
-         docker{
-             image 'python:3.9'
-         }
-    }
+    agent any
     stages {
         stage('Run App') {
             steps {
-                sh 'python app.py'
+                sh 'python3 app.py'
             }
         }
     }
